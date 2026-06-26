@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youtube UI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            display: flex;
+            border: 1px solid black;
+            height: 100vh;
+        }
+
+        aside {
+            border: 1px solid black;
+            flex: 1 1 200px;
+        }
+
+        .main-wrapper {
+            border: 1px solid black;
+            flex: 11 1 auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        nav {
+            border: 1px solid black;
+            flex: 1 1 50px;
+        }
+
+        main {
+            border: 1px solid black;
+            flex: 11 1 auto;
+        }
+    </style>
+</head>
+<body>
+    <aside>Sidebar</aside>
+    <div class="main-wrapper">
+        <nav>Navbar</nav>
+        <main>Main</main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position: Absolute</title>
+    <style>
+        * {
+            margin: 0;
+        }
+
+        .item {
+            border: 1px solid black;
+            color: white;
+            width: 200px;
+            height: 150px;
+        }
+        
+        .item-1 {
+            background-color: green; 
+            position: absolute;
+            top: 50px;
+            right: 50px;
+        }
+
+        .item-2 {
+            margin-left: 10px;
+            background-color: red;
+            position: absolute;
+            top: 50px;
+            right: 50px;
+        }
+    </style>
+</head>
+<body>
+    <!-- position: absolute; 
+     (canh chỉnh vị trí phần tử HTML so với vị trí của phần tử cha hiện tại) -->
+    <div class="item item-1">
+        Item 1
+        <div class="item item-2">Item 2</div>
+    </div>
+</body>
+</html>

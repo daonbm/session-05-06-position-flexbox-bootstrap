@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position: Fixed</title>
+    <style>
+        * {
+            margin: 0;
+        }
+
+        .item {
+            border: 1px solid black;
+            color: white;
+            width: 200px;
+            height: 150px;
+        }
+        
+        .item-1 {
+            background-color: green; 
+            position: fixed;
+            top: 50px;
+            right: 50px;
+        }
+
+        .item-2 {
+            margin-left: 10px;
+            background-color: red;
+            position: fixed;
+            bottom: 50px;
+            left: 50px;
+        }
+    </style>
+</head>
+<body>
+    <!-- position: fixed; 
+     (canh chỉnh vị trí phần tử HTML ở vị trí bất kỳ so với trình duyệt 
+     mà không quan tâm tới vị trí của phần tử cha hiện tại) -->
+    <div class="item item-1">
+        Item 1
+        <div class="item item-2">Item 2</div>
+    </div>
+</body>
+</html>
